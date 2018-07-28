@@ -74,9 +74,32 @@ trail 3:Optimizer: AdamOptimizer Learning Rate: 0.0003 No of steps: 200 Loss: 0.
 
 trail 1:
 Optimizer: AdamOptimizer learning_rate = 0.03 training_iters = 1000 Average Loss= 6.53944, Average Accuracy= 90.23%
+
 trail 2:
 Optimizer: AdamOptimizer learning_rate = 0.003 training_iters = 1000 Average Loss= 2.037253, Average Accuracy= 55.00%
+
 trail 3:
 Optimizer: AdamOptimizer learning_rate = 0.0003 training_iters = 1000 Average Loss= 0.651687, Average Accuracy= 13.00%
 
 ![](https://github.com/nlns3444/python-dl/blob/master/labs/lab4/doc/q2.png)
+
+
+## compare the results of cnn and rnn/lstm
+
+there are two different neural networks that we used are cnn rnn and lstm, we know that rnn model do well with sequence of continuous  data and is  well known for solving different kinds of problem and we also know that cnn is the best fro the image classification
+
+in the assignment we tried to compare the cnn rnn model with same text data set, each of these networks have their own pros and cons as well, when compared between these two models rnn is the best model for predicting the sequential data ,and coming to cnn it is best when it comes to image classification, compared their accuracy and loss , one can see that given constraints the cnn neural works better as we have use the application of finding the next words from given words.
+
+## image classification with cnn:
+
+trail 1:
+Filter size 16,36 final layer = 128 No of Steps: 300 Test accuracy 0.121
+
+trail 2:
+Filter size 32,64 final layer = 128 No of Steps: 300 Test accuracy 0.18324
+
+trail 3:
+Filter size 64,128 final layer = 128 No of Steps: 300 Test accuracy 0.0467
+
+
+![](https://github.com/nlns3444/python-dl/blob/master/labs/lab4/doc/q4.jpeg)
