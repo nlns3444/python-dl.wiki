@@ -54,3 +54,17 @@ the dataset is a text file and we have used a ai data for image classification m
 ## text classification with cnn:
 
 ![](https://github.com/nlns3444/python-dl/blob/master/labs/lab4/doc/q1.jpeg)
+
+we have changed different parameters to see the different outcomes
+
+trail 1: Optimizer: AdamOptimizer Learning Rate: 0.03 No of steps: 200 Loss: 6.03479 Accuracy: 0.555556
+
+trail 2:Optimizer: AdamOptimizer Learning Rate: 0.003 No of steps: 200 Loss: 2.85718, Accuracy: 0.222222
+
+trail 3:Optimizer: AdamOptimizer Learning Rate: 0.0003 No of steps: 200 Loss: 0.002789, Accuracy: 0.9333
+
+
+## tensorflow:
+
+![](https://github.com/nlns3444/python-dl/blob/master/labs/lab4/doc/tensorflow.png)
+![](https://github.com/nlns3444/python-dl/blob/master/labs/lab4/doc/tensorbd.png)
