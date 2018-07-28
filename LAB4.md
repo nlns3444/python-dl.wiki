@@ -68,3 +68,15 @@ trail 3:Optimizer: AdamOptimizer Learning Rate: 0.0003 No of steps: 200 Loss: 0.
 
 ![](https://github.com/nlns3444/python-dl/blob/master/labs/lab4/doc/tensorflow.png)
 ![](https://github.com/nlns3444/python-dl/blob/master/labs/lab4/doc/tensorbd.png)
+
+
+## text classification with rnn:
+
+trail 1:
+Optimizer: AdamOptimizer learning_rate = 0.03 training_iters = 1000 Average Loss= 6.53944, Average Accuracy= 90.23%
+trail 2:
+Optimizer: AdamOptimizer learning_rate = 0.003 training_iters = 1000 Average Loss= 2.037253, Average Accuracy= 55.00%
+trail 3:
+Optimizer: AdamOptimizer learning_rate = 0.0003 training_iters = 1000 Average Loss= 0.651687, Average Accuracy= 13.00%
+
+![](https://github.com/nlns3444/python-dl/blob/master/labs/lab4/doc/q2.png)
